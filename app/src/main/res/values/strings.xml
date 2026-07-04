@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">AnySSH</string>
+    <string name="action_settings">设置</string>
+
+    <!-- 底部导航 -->
+    <string name="tab_hosts">主机</string>
+    <string name="tab_tunnels">隧道</string>
+    <string name="tab_settings">设置</string>
+
+    <!-- 主机 -->
+    <string name="hosts_title">主机</string>
+    <string name="hosts_subtitle">管理你的 SSH 服务器</string>
+    <string name="add_host">添加主机</string>
+    <string name="edit_host">编辑主机</string>
+    <string name="host_name">名称</string>
+    <string name="host_address">主机地址</string>
+    <string name="host_port">端口</string>
+    <string name="host_username">用户名</string>
+    <string name="auth_password">密码</string>
+    <string name="auth_key">私钥</string>
+    <string name="auth_passphrase">私钥口令</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="connect">连接</string>
+    <string name="terminal">终端</string>
+    <string name="sftp">SFTP</string>
+    <string name="forward">端口转发</string>
+    <string name="empty_hosts">还没有主机\n点击右下角添加</string>
+    <string name="hint_name">我的服务器</string>
+    <string name="hint_host">192.168.1.1 或 example.com</string>
+    <string name="hint_username">root</string>
+    <string name="hint_password">••••••••</string>
+
+    <!-- 隧道 -->
+    <string name="tunnels_title">隧道</string>
+    <string name="tunnels_subtitle">活跃的端口转发</string>
+    <string name="empty_tunnels">暂无活跃隧道\n在主机详情中启动端口转发</string>
+
+    <!-- 终端 -->
+    <string name="connecting">连接中…</string>
+    <string name="connected">已连接</string>
+    <string name="disconnected">已断开</string>
+    <string name="conn_failed">连接失败</string>
+
+    <!-- SFTP -->
+    <string name="sftp_title">文件</string>
+    <string name="upload">上传</string>
+    <string name="download">下载</string>
+    <string name="new_folder">新建文件夹</string>
+
+    <!-- 设置 -->
+    <string name="settings_about">关于</string>
+    <string name="settings_about_desc">AnySSH v1.0 · 纯 Kotlin + sshj</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_terminal_font">终端字号</string>
+    <string name="settings_clear_creds">清除所有主机</string>
+</resources>
