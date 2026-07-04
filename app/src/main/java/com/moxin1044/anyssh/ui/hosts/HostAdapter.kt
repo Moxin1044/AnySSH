@@ -27,7 +27,7 @@ class HostAdapter(
             tvName.text = h.name.ifEmpty { h.host }
             tvAddress.text = "${h.username}@${h.host}:${h.port}"
             tvInitial.text = UiUtils.initial(if (h.name.isNotEmpty()) h.name else h.host)
-            UiUtils.setCircleBg(avatarBg, UiUtils.colorFor(h.colorIndex))
+            tvInitial.setBackgroundColor(UiUtils.colorFor(h.colorIndex))
             root.setOnClickListener { onClick(h) }
             btnMore.setOnClickListener { onMore(h) }
         }

@@ -1,43 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- 品牌色：靛蓝 -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="brand_primary">#5B7CFA</color>
-    <color name="brand_primary_dark">#3F5FD9</color>
-    <color name="brand_accent">#22D3EE</color>
+    <!-- 唯一强调色 -->
+    <color name="accent">#6366F1</color>
+    <color name="accent_pressed">#4F46E5</color>
 
-    <!-- 浅色主题 -->
-    <color name="bg_light">#F6F8FC</color>
-    <color name="surface_light">#FFFFFFFF</color>
-    <color name="card_light">#FFFFFFFF</color>
-    <color name="text_primary_light">#1A1B26</color>
-    <color name="text_secondary_light">#6B7280</color>
-    <color name="divider_light">#EEF0F4</color>
+    <!-- 浅色：纸白 + 墨黑 -->
+    <color name="bg_light">#FAFAFA</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="ink_light">#0A0A0A</color>
+    <color name="ink_secondary_light">#525252</color>
+    <color name="ink_tertiary_light">#A3A3A3</color>
+    <color name="hairline_light">#E5E5E5</color>
 
-    <!-- 深色主题 -->
-    <color name="bg_dark">#0F1117</color>
-    <color name="surface_dark">#171A23</color>
-    <color name="card_dark">#1E2230</color>
-    <color name="text_primary_dark">#E6E8EE</color>
-    <color name="text_secondary_dark">#8B90A0</color>
-    <color name="divider_dark">#2A2E3C</color>
+    <!-- 深色：纯黑 + 纸白 -->
+    <color name="bg_dark">#0A0A0A</color>
+    <color name="surface_dark">#141414</color>
+    <color name="ink_dark">#FAFAFA</color>
+    <color name="ink_secondary_dark">#A3A3A3</color>
+    <color name="ink_tertiary_dark">#525252</color>
+    <color name="hairline_dark">#1F1F1F</color>
 
     <!-- 终端 -->
-    <color name="terminal_bg">#1E1E2E</color>
+    <color name="terminal_bg">#0A0A0A</color>
 
-    <!-- 主机头像调色板 -->
-    <color name="host_c0">#5B7CFA</color>
-    <color name="host_c1">#22D3EE</color>
-    <color name="host_c2">#A78BFA</color>
-    <color name="host_c3">#F472B6</color>
-    <color name="host_c4">#34D399</color>
-    <color name="host_c5">#FBBF24</color>
-    <color name="host_c6">#FB7185</color>
-    <color name="host_c7">#60A5FA</color>
+    <!-- 主机头像纯色（8 色循环） -->
+    <color name="host_c0">#6366F1</color>
+    <color name="host_c1">#06B6D4</color>
+    <color name="host_c2">#8B5CF6</color>
+    <color name="host_c3">#EC4899</color>
+    <color name="host_c4">#10B981</color>
+    <color name="host_c5">#F59E0B</color>
+    <color name="host_c6">#F43F5E</color>
+    <color name="host_c7">#3B82F6</color>
 
     <!-- 状态 -->
-    <color name="status_online">#34D399</color>
-    <color name="status_offline">#8B90A0</color>
+    <color name="status_on">#10B981</color>
+    <color name="status_off">#A3A3A3</color>
+
+    <!-- 兼容别名 -->
+    <color name="brand_primary">@color/accent</color>
+    <color name="brand_primary_dark">@color/accent_pressed</color>
+    <color name="brand_accent">@color/accent</color>
+    <color name="status_online">@color/status_on</color>
+    <color name="status_offline">@color/status_off</color>
+    <color name="status_online_bg">#1A10B981</color>
+    <color name="status_offline_bg">#1AA3A3A3</color>
 </resources>

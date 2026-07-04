@@ -11,27 +11,34 @@ import com.moxin1044.anyssh.R
  */
 object UiUtils {
 
-    private val HOST_COLORS = intArrayOf(
-        0xFF5B7CFA.toInt(),
-        0xFF22D3EE.toInt(),
-        0xFFA78BFA.toInt(),
-        0xFFF472B6.toInt(),
-        0xFF34D399.toInt(),
-        0xFFFBBF24.toInt(),
-        0xFFFB7185.toInt(),
-        0xFF60A5FA.toInt()
+    /** 渐变色对：每项 [startColor, endColor] */
+    private val HOST_GRADIENTS = arrayOf(
+        intArrayOf(0xFF818CF8.toInt(), 0xFF6366F1.toInt()),  // 靛蓝
+        intArrayOf(0xFF22D3EE.toInt(), 0xFF0891B2.toInt()),  // 青色
+        intArrayOf(0xFFC4B5FD.toInt(), 0xFF8B5CF6.toInt()),  // 紫罗兰
+        intArrayOf(0xFFF9A8D4.toInt(), 0xFFEC4899.toInt()),  // 粉红
+        intArrayOf(0xFF6EE7B7.toInt(), 0xFF10B981.toInt()),  // 翠绿
+        intArrayOf(0xFFFCD34D.toInt(), 0xFFF59E0B.toInt()),  // 琥珀
+        intArrayOf(0xFFFDA4AF.toInt(), 0xFFF43F5E.toInt()),  // 玫红
+        intArrayOf(0xFF93C5FD.toInt(), 0xFF3B82F6.toInt())   // 蔚蓝
     )
 
-    fun colorFor(index: Int): Int = HOST_COLORS[index % HOST_COLORS.size]
+    /** 单色（兼容旧调用） */
+    fun colorFor(index: Int): Int = HOST_GRADIENTS[index % HOST_GRADIENTS.size][1]
 
-    /** 给 View 设置圆形背景色（用于头像） */
+    /** 给 View 设置圆形渐变背景（用于头像） */
     fun setCircleBg(view: View, color: Int) {
-        val d = GradientDrawable().apply {
-            shape = GradientDrawable.OVAL
-            setColor(color)
-        }
+        val gradient = gradientFor(color) ?: intArrayOf(color, color)
+        val d = GradientDrawable(
+            GradientDrawable.Orientation.TL_BR,
+            gradient
+        ).apply { shape = GradientDrawable.OVAL }
         view.background = d
     }
+
+    /** 根据末端色反查渐变对 */
+    private fun gradientFor(endColor: Int): IntArray? =
+        HOST_GRADIENTS.firstOrNull { it[1] == endColor }
 
     /** 首字母（取名称第一个字符大写） */
     fun initial(name: String): String {
